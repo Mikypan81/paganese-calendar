@@ -23,6 +23,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 1
   },
@@ -50,6 +52,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 2
   },
@@ -77,6 +81,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 3
   },
@@ -104,6 +110,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 4
   },
@@ -131,6 +139,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 5
   },
@@ -166,6 +176,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 6
   },
@@ -193,6 +205,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 7
   },
@@ -220,6 +234,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 8
   },
@@ -247,6 +263,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 9
   },
@@ -282,6 +300,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 10
   },
@@ -317,6 +337,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 11
   },
@@ -344,6 +366,8 @@
     "resultState": 4,
     "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 12
   },
@@ -354,10 +378,10 @@
     "home": "ANZIO CALCIO 1924",
     "away": "PAGANESE CALCIO 1926",
     "homeGoals": 0,
-    "awayGoals": 0,
+    "awayGoals": 1,
     "change": null,
     "field": "STADIO COMUNALE M. BRUSCHINI",
-    "outcome": "",
+    "outcome": "Da Giudice sportivo",
     "isRescheduled": false,
     "liveUrl": null,
     "winner": null,
@@ -368,9 +392,11 @@
     "fieldAddress": "VIA OLIMPICA 24, ANZIO (RM)",
     "variation": null,
     "isInverted": false,
-    "resultState": 0,
-    "isPlayed": false,
+    "resultState": 4,
+    "isPlayed": true,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 13
   },
@@ -398,6 +424,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 14
   },
@@ -425,15 +453,17 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 15
   },
   {
-    "id": 10343654,
+    "id": 11128462,
     "date": "2026-12-13",
     "time": "14:30:00",
     "home": "PAGANESE CALCIO 1926",
-    "away": "CERTOSA A.R.L.",
+    "away": "V. CAMPAGNANO GIALLOBLU",
     "homeGoals": 0,
     "awayGoals": 0,
     "change": null,
@@ -443,7 +473,7 @@
     "liveUrl": null,
     "winner": null,
     "homeLogo": "https://play.lnd.it/lndimg/71942/71942-web.jpg",
-    "awayLogo": "https://play.lnd.it/lndimg/12400/12400-web.png",
+    "awayLogo": "https://play.lnd.it/lndimg/965240/965240-web.jpeg",
     "endedOnPenalties": false,
     "isLive": false,
     "fieldAddress": "VIA CESARE SPORTELLI, PAGANI (SA)",
@@ -452,6 +482,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 16
   },
@@ -479,6 +511,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "andata",
     "_giornata_pagina": 17
   },
@@ -506,6 +540,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 1
   },
@@ -533,6 +569,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 2
   },
@@ -560,6 +598,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 3
   },
@@ -587,6 +627,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 4
   },
@@ -614,6 +656,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 5
   },
@@ -641,6 +685,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 6
   },
@@ -668,6 +714,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 7
   },
@@ -695,6 +743,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 8
   },
@@ -722,6 +772,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 9
   },
@@ -749,6 +801,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 10
   },
@@ -776,6 +830,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 11
   },
@@ -803,6 +859,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 12
   },
@@ -830,6 +888,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 13
   },
@@ -857,6 +917,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 14
   },
@@ -884,14 +946,16 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 15
   },
   {
-    "id": 10343807,
+    "id": 11128425,
     "date": "2027-04-25",
     "time": "15:00:00",
-    "home": "CERTOSA A.R.L.",
+    "home": "V. CAMPAGNANO GIALLOBLU",
     "away": "PAGANESE CALCIO 1926",
     "homeGoals": 0,
     "awayGoals": 0,
@@ -901,7 +965,7 @@
     "isRescheduled": false,
     "liveUrl": null,
     "winner": null,
-    "homeLogo": "https://play.lnd.it/lndimg/12400/12400-web.png",
+    "homeLogo": "https://play.lnd.it/lndimg/965240/965240-web.jpeg",
     "awayLogo": "https://play.lnd.it/lndimg/71942/71942-web.jpg",
     "endedOnPenalties": false,
     "isLive": false,
@@ -911,6 +975,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 16
   },
@@ -938,6 +1004,8 @@
     "resultState": 0,
     "isPlayed": false,
     "isRest": false,
+    "flags": [],
+    "publicNote": null,
     "_leg": "ritorno",
     "_giornata_pagina": 17
   }
