@@ -3636,7 +3636,7 @@
     "home": "GELBISON A.R.L.",
     "away": "MONASTIR 1983",
     "homeGoals": 0,
-    "awayGoals": 0,
+    "awayGoals": 2,
     "change": {
       "originalDate": "2026-11-29",
       "originalTime": "14:30:00",
@@ -3647,7 +3647,7 @@
       "hasDiff": true
     },
     "field": "STADIO \"G.MORRA\"",
-    "outcome": "",
+    "outcome": "Da referto arbitrale",
     "isRescheduled": false,
     "liveUrl": null,
     "winner": null,
@@ -3658,8 +3658,8 @@
     "fieldAddress": "VIA TORRUSIO, VALLO DELLA LUCANIA (SA)",
     "variation": "confirmed",
     "isInverted": false,
-    "resultState": 0,
-    "isPlayed": false,
+    "resultState": 2,
+    "isPlayed": true,
     "isRest": false,
     "flags": [],
     "publicNote": null,
