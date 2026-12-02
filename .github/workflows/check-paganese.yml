@@ -22,7 +22,21 @@ jobs:
           python-version: "3.x"
 
       - name: Estrai calendario LND e genera ICS
-        run: python scripts/estrai_calendario.py
+        # Il sito LND a volte risponde con una pagina d'attesa/errore temporanea:
+        # in quel caso lo script esce con errore senza toccare il calendario,
+        # quindi riproviamo fino a 3 volte a 10 minuti di distanza.
+        run: |
+          for tentativo in 1 2 3; do
+            echo "Tentativo $tentativo di 3"
+            if python scripts/estrai_calendario.py; then
+              exit 0
+            fi
+            if [ "$tentativo" -lt 3 ]; then
+              echo "Sito LND non disponibile, nuovo tentativo tra 10 minuti..."
+              sleep 600
+            fi
+          done
+          exit 1
 
       - name: Controlla file generati
         run: |
